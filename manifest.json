@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name":"Youtube Speed controller",
+    "version":"1.0.0",
+    "description":"Control youtube playback speed",
+    "content_scripts":[
+        {
+            "matches":["https://www.youtube.com/*"],
+            "js":["content.js"],
+            "css":["style.css"],
+            "run_at":"document_idle"
+        }
+    ]
+}
